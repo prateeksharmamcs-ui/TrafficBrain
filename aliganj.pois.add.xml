@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<additional>
+  <!-- Lucknow named places — auto-extracted from OSM. Each <poi> has a `name` attribute that sumo-gui will show as a label when 'Show POI Names' is enabled. Categories are encoded via the `type` attribute and displayed via per-type colors. -->
+  <poi id="poi_station_0" name="Mohibullapur" type="station" color="20,40,120,255" layer="9" width="22" height="22" x="2699.21" y="3939.30"/>
+  <poi id="poi_hospital_1" name="Varshney Clinic and Hospital" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2286.85" y="1844.62"/>
+  <poi id="poi_hospital_2" name="Saral Krishna Hospital" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="3250.51" y="1978.44"/>
+  <poi id="poi_hospital_3" name="Jeevan Hospital And Trauma Centre" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2437.96" y="2553.14"/>
+  <poi id="poi_hospital_4" name="Harsha Hospital, Lucknow" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2129.89" y="2516.42"/>
+  <poi id="poi_hospital_5" name="Aliganj Orthopadic and Orthoscopy Centre" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2967.41" y="2245.90"/>
+  <poi id="poi_hospital_6" name="Sushrut Hospital Maternity and Trauma Centre" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2359.70" y="2455.52"/>
+  <poi id="poi_hospital_7" name="Arushi Medical Center" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2941.50" y="2532.50"/>
+  <poi id="poi_hospital_8" name="Kilkari Child and Mother Care Centre" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2393.43" y="2192.98"/>
+  <poi id="poi_worship_9" name="Bhuiyan Devi Mandir" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2733.79" y="2696.87"/>
+  <poi id="poi_bank_10" name="United Bank Of India (Aliganj)" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2704.53" y="2653.66"/>
+  <poi id="poi_shop_11" name="Pappoo Store" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3037.19" y="2517.81"/>
+  <poi id="poi_bank_12" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="3059.44" y="2544.18"/>
+  <poi id="poi_shop_13" name="Chips Center" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3073.07" y="2555.00"/>
+  <poi id="poi_shop_14" name="Wow Momos" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3069.24" y="2551.49"/>
+  <poi id="poi_shop_15" name="Palm Delight Takeaway Food Truck" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3026.54" y="2496.94"/>
+  <poi id="poi_shop_16" name="Sign-In Cafe" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3107.40" y="2517.78"/>
+  <poi id="poi_shop_17" name="Milk Dairy" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2715.21" y="2826.52"/>
+  <poi id="poi_shop_18" name="Woody wood furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3003.65" y="2441.71"/>
+  <poi id="poi_shop_19" name="Baskin Robbins" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2989.48" y="2420.28"/>
+  <poi id="poi_shop_20" name="Burger Beans" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3011.12" y="2399.24"/>
+  <poi id="poi_shop_21" name="Golden Leaf" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2977.57" y="2400.99"/>
+  <poi id="poi_bank_22" name="United Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2956.21" y="2375.57"/>
+  <poi id="poi_shop_23" name="Sree Nath Chicken place" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2922.56" y="2326.74"/>
+  <poi id="poi_shop_24" name="Summit Food Point" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2959.09" y="2255.86"/>
+  <poi id="poi_shop_25" name="South Indian Tamil Nadu Dosa" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3025.30" y="2267.60"/>
+  <poi id="poi_shop_26" name="Mahalaxmi Sweets and chat" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3060.47" y="2257.79"/>
+  <poi id="poi_shop_27" name="Optical Shop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3078.64" y="2266.27"/>
+  <poi id="poi_shop_28" name="Firoz Beauty Salon" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3079.15" y="2295.00"/>
+  <poi id="poi_shop_29" name="Pizza and Meals" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3115.41" y="2296.09"/>
+  <poi id="poi_hotel_30" name="Neelgiri Girls Hostel" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="3142.08" y="2290.81"/>
+  <poi id="poi_shop_31" name="Manosalwa Rasoi" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3122.57" y="2365.40"/>
+  <poi id="poi_shop_32" name="Usha Fashion Designing and clothes store" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3148.13" y="2369.54"/>
+  <poi id="poi_shop_33" name="RK Enterprise" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3156.86" y="2362.81"/>
+  <poi id="poi_shop_34" name="e-kartCourier Services" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3138.69" y="2423.58"/>
+  <poi id="poi_shop_35" name="National Shoe Company" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3254.30" y="2561.84"/>
+  <poi id="poi_shop_36" name="Medi At Door( Medicine Home delivery)" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3245.30" y="2599.03"/>
+  <poi id="poi_worship_37" name="Hare Shankar Ji" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="3232.33" y="2609.26"/>
+  <poi id="poi_shop_38" name="Gupta Caterers" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3150.91" y="2633.73"/>
+  <poi id="poi_hospital_39" name="Indu Medical Center" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="3225.60" y="2754.24"/>
+  <poi id="poi_shop_40" name="Gilori The Taste Of Nawabs" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3287.67" y="2813.44"/>
+  <poi id="poi_shop_41" name="Studio K Salon" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3289.90" y="2909.44"/>
+  <poi id="poi_shop_42" name="Cafe Broadway 9" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="3336.59" y="2904.43"/>
+  <poi id="poi_hotel_43" name="Central Government Touring Officers Guest House" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2754.67" y="2716.34"/>
+  <poi id="poi_hospital_44" name="The Doctors Corner" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="3348.24" y="2062.93"/>
+  <poi id="poi_chowk_45" name="Purania Chauraha" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="2983.86" y="2177.66"/>
+  <poi id="poi_chowk_46" name="Beligarad Chauraha Marg" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="3144.95" y="2647.19"/>
+</additional>

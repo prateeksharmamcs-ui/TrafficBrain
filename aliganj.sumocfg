@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Eclipse SUMO config — Aliganj area, north Lucknow.
+  Bbox: 26.890-26.901°N, 80.928-80.946°E (~1.2 x 1.8 km).
+  Includes 66 traffic lights, 47 named POIs, mixed Indian fleet,
+  ambulance preemption, sublane lane-jumping, signal-jumping.
+
+  Run:
+    sumo-gui -c aliganj.sumocfg
+-->
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="aliganj.net.xml"/>
+        <route-files value="routes_motorcycle.xml,routes_car.xml,routes_auto.xml,routes_bus.xml,routes_truck.xml,routes_ambulance.xml"/>
+        <additional-files value="lucknow.types.add.xml,aliganj.poly.xml,aliganj.pois.add.xml"/>
+    </input>
+
+    <gui_only>
+        <gui-settings-file value="lucknow.gui.xml"/>
+    </gui_only>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="1.0"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <lateral-resolution value="0.4"/>
+        <collision.action value="warn"/>
+        <collision.mingap-factor value="0.0"/>
+        <time-to-teleport value="600"/>
+    </processing>
+
+    <routing>
+        <device.rerouting.probability value="0.20"/>
+        <device.rerouting.period value="60"/>
+    </routing>
+
+    <emergency>
+        <device.bluelight.explicit value="ambulance"/>
+    </emergency>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+        <duration-log.statistics value="true"/>
+    </report>
+
+</configuration>

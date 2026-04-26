@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Vehicle types for a realistic Lucknow / Indian urban traffic mix.
+
+  Key SUMO behavior knobs used (per type):
+    minGap          - tail-to-nose gap when stopped. Indian default ~0.5-1.0 m
+                      vs the European ~2.5 m. This produces "bumper to bumper"
+                      packing.
+    tau             - reaction time. Lower = tailgating.
+    accel/decel     - acceleration / deceleration limits.
+    speedFactor     - per-driver speed multiplier. A normc(mean,stddev,min,max)
+                      distribution gives heterogeneous speeds — some drivers
+                      crawl, others speed.
+    sigma           - Krauss imperfection (driver "noise"). Higher = more erratic.
+
+  Lane-change model (LC2013/SL2015 with sublane resolution):
+    lcStrategic     - look-ahead lane changing (urgent ones)
+    lcCooperative   - willingness to make space for others (Indian: low)
+    lcSpeedGain     - eagerness to change for speed gain (Indian: high)
+    lcKeepRight     - keep-right tendency (low for India, also lefthand)
+    lcAssertive     - willingness to push into smaller gaps
+    lcImpatience    - increases tendency to push as wait grows
+    lcPushy         - push other vehicles to make space
+    lcSublane       - sublane drift propensity
+
+  Junction model — signal jumping & gap acceptance:
+    jmDriveAfterRedTime  - drive even N s after red onset (signal jumping)
+    jmDriveRedSpeed      - speed at which to enter on red
+    jmIgnoreFoeProb      - probability of ignoring a conflicting vehicle
+    jmIgnoreFoeSpeed     - foe-speed below which to ignore them
+    jmIgnoreJunctionFoeProb - ignore foes already in the junction
+    jmTimegapMinor       - min accepted gap when entering with minor priority
+    impatience           - 0..1 base impatience; raises gap-acceptance over time
+
+  Vehicle classes (vClass) determine routing on lane permissions.
+-->
+<additional>
+
+    <!-- Default speed factor distributions: heterogeneous drivers -->
+    <!-- normc(mean, stddev, lower-cutoff, upper-cutoff)            -->
+
+    <!-- Passenger car: ~20% of Indian urban fleet. Moderate aggression. -->
+    <vType id="car"
+           vClass="passenger"
+           length="4.3" width="1.7" height="1.5"
+           minGap="0.8" tau="0.9" sigma="0.55"
+           accel="2.6" decel="4.5" emergencyDecel="9.0"
+           maxSpeed="22.2"
+           speedFactor="normc(1.05,0.20,0.7,1.5)"
+           color="0.20,0.55,0.85"
+           carFollowModel="Krauss"
+           laneChangeModel="SL2015"
+           lcStrategic="1.0" lcCooperative="0.4" lcSpeedGain="2.0"
+           lcKeepRight="0.2" lcAssertive="2.0" lcImpatience="0.5"
+           lcPushy="0.3" lcSublane="1.5"
+           jmDriveAfterRedTime="1.0" jmDriveRedSpeed="6.0"
+           jmIgnoreFoeProb="0.05" jmIgnoreFoeSpeed="3.0"
+           jmTimegapMinor="0.8"
+           impatience="0.6"
+           guiShape="passenger"/>
+
+    <!-- Motorcycle / scooter: dominant in Lucknow (~50% of fleet).        -->
+    <!-- Tiny, weaves through gaps, very tight following, frequent signal  -->
+    <!-- jumping.                                                          -->
+    <vType id="motorcycle"
+           vClass="motorcycle"
+           length="2.1" width="0.8" height="1.4"
+           minGap="0.4" tau="0.6" sigma="0.7"
+           accel="3.5" decel="5.5" emergencyDecel="9.0"
+           maxSpeed="19.4"
+           speedFactor="normc(1.10,0.30,0.6,1.7)"
+           color="0.95,0.35,0.10"
+           carFollowModel="Krauss"
+           laneChangeModel="SL2015"
+           lcStrategic="1.0" lcCooperative="0.1" lcSpeedGain="5.0"
+           lcKeepRight="0.0" lcAssertive="5.0" lcImpatience="0.9"
+           lcPushy="1.0" lcSublane="3.0"
+           jmDriveAfterRedTime="3.0" jmDriveRedSpeed="8.0"
+           jmIgnoreFoeProb="0.30" jmIgnoreFoeSpeed="5.0"
+           jmIgnoreJunctionFoeProb="0.20"
+           jmTimegapMinor="0.4"
+           impatience="0.9"
+           guiShape="motorcycle"/>
+
+    <!-- Auto-rickshaw (3-wheeler): ~15-20% of fleet, slow but aggressive,  -->
+    <!-- frequent stops, narrow.                                            -->
+    <vType id="auto"
+           vClass="taxi"
+           length="2.8" width="1.4" height="1.7"
+           minGap="0.5" tau="0.8" sigma="0.65"
+           accel="2.2" decel="4.0" emergencyDecel="8.0"
+           maxSpeed="13.9"
+           speedFactor="normc(0.95,0.20,0.5,1.3)"
+           color="0.95,0.85,0.10"
+           carFollowModel="Krauss"
+           laneChangeModel="SL2015"
+           lcStrategic="1.0" lcCooperative="0.2" lcSpeedGain="3.0"
+           lcKeepRight="0.0" lcAssertive="3.5" lcImpatience="0.8"
+           lcPushy="0.7" lcSublane="2.0"
+           jmDriveAfterRedTime="2.0" jmDriveRedSpeed="6.0"
+           jmIgnoreFoeProb="0.18" jmIgnoreFoeSpeed="4.0"
+           jmIgnoreJunctionFoeProb="0.10"
+           jmTimegapMinor="0.5"
+           impatience="0.85"
+           guiShape="passenger/sedan"/>
+
+    <!-- Public bus: ~3-5% of fleet, big and slow but assertive.            -->
+    <vType id="bus"
+           vClass="bus"
+           length="12.0" width="2.5" height="3.4"
+           minGap="1.5" tau="1.4" sigma="0.4"
+           accel="1.2" decel="3.5" emergencyDecel="7.0"
+           maxSpeed="16.7"
+           speedFactor="normc(0.90,0.10,0.7,1.1)"
+           color="0.50,0.20,0.55"
+           carFollowModel="Krauss"
+           laneChangeModel="SL2015"
+           lcStrategic="0.8" lcCooperative="0.5" lcSpeedGain="1.0"
+           lcKeepRight="0.5" lcAssertive="1.5" lcImpatience="0.4"
+           lcPushy="0.3" lcSublane="0.5"
+           jmDriveAfterRedTime="0.5" jmDriveRedSpeed="3.0"
+           jmIgnoreFoeProb="0.02"
+           jmTimegapMinor="1.5"
+           impatience="0.4"
+           guiShape="bus"/>
+
+    <!-- Delivery / goods truck: ~5%.                                        -->
+    <vType id="truck"
+           vClass="truck"
+           length="7.5" width="2.4" height="3.0"
+           minGap="1.2" tau="1.3" sigma="0.45"
+           accel="1.4" decel="3.8" emergencyDecel="7.0"
+           maxSpeed="16.7"
+           speedFactor="normc(0.85,0.15,0.6,1.1)"
+           color="0.40,0.35,0.30"
+           carFollowModel="Krauss"
+           laneChangeModel="SL2015"
+           lcStrategic="0.8" lcCooperative="0.4" lcSpeedGain="1.2"
+           lcKeepRight="0.4" lcAssertive="1.8" lcImpatience="0.5"
+           lcPushy="0.4" lcSublane="0.8"
+           jmDriveAfterRedTime="0.8" jmDriveRedSpeed="4.0"
+           jmIgnoreFoeProb="0.03"
+           jmTimegapMinor="1.2"
+           impatience="0.5"
+           guiShape="truck"/>
+
+    <!-- AMBULANCE — emergency vehicle. Has bluelight device (route        -->
+    <!-- preempts other vehicles), high accel, ignores red lights, large  -->
+    <!-- speed factor.                                                     -->
+    <vType id="ambulance"
+           vClass="emergency"
+           length="5.5" width="2.0" height="2.5"
+           minGap="0.8" tau="0.7" sigma="0.3"
+           accel="3.0" decel="6.0" emergencyDecel="10.0"
+           maxSpeed="27.8"
+           speedFactor="normc(1.30,0.10,1.1,1.5)"
+           color="1.0,0.05,0.05"
+           carFollowModel="Krauss"
+           laneChangeModel="SL2015"
+           lcStrategic="1.0" lcCooperative="0.0" lcSpeedGain="5.0"
+           lcKeepRight="0.0" lcAssertive="5.0" lcImpatience="1.0"
+           lcPushy="1.0" lcSublane="2.5"
+           jmDriveAfterRedTime="60" jmDriveRedSpeed="10.0"
+           jmIgnoreFoeProb="0.50" jmIgnoreFoeSpeed="6.0"
+           jmIgnoreJunctionFoeProb="0.40"
+           jmTimegapMinor="0.3"
+           impatience="1.0"
+           guiShape="emergency">
+        <param key="has.bluelight.device" value="true"/>
+        <param key="device.bluelight.reactiondist" value="25"/>
+    </vType>
+
+</additional>
