@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<additional>
+  <!-- Bangalore CBD incidents: 1 major accident, 2 minor accidents, 1 construction zone, 1 pothole/bad road. Loaded via sumocfg additional-files. -->
+  <!-- Type for incident-marker vehicles: stationary, eye-catching -->
+  <vType id="wrecked_car" vClass="passenger" length="4.5" width="1.8" color="0.9,0.1,0.1" guiShape="passenger"/>
+  <vType id="broken_truck" vClass="truck" length="8.0" width="2.4" color="0.9,0.5,0.1" guiShape="truck"/>
+  <rerouter id="rerouter_major_accident" edges="360861358#0">
+    <interval begin="600" end="1800">
+      <closingReroute id="360861358#0" disallow="passenger motorcycle taxi bus truck delivery emergency"/>
+    </interval>
+  </rerouter>
+  <!-- =-= 1) MAJOR ACCIDENT: full closure 600s..1800s =-= -->
+  <rerouter id="rerouter_minor_accident_1" edges="764500256#1">
+    <interval begin="1200" end="1800">
+      <closingLaneReroute id="764500256#1_0" disallow="passenger motorcycle taxi bus truck delivery emergency"/>
+    </interval>
+  </rerouter>
+  <!-- =-= 2) MINOR ACCIDENT #1: lane 0 closed 1200s..1800s =-= -->
+  <rerouter id="rerouter_construction" edges="435249314#0">
+    <interval begin="0" end="3600">
+      <closingLaneReroute id="435249314#0_0" disallow="passenger motorcycle taxi bus truck delivery"/>
+    </interval>
+  </rerouter>
+  <!-- =-= 3) CONSTRUCTION ZONE: lane 0 closed for full simulation =-= -->
+  <!-- =-= 4) POTHOLE / BAD ROAD: speed reduced to 3 m/s =-= -->
+  <variableSpeedSign id="vss_pothole" lanes="36913434#8_0 36913434#8_1">
+    <step time="0" speed="3.0"/>
+  </variableSpeedSign>
+  <rerouter id="rerouter_broken_truck" edges="161416660#3">
+    <interval begin="900" end="2100">
+      <closingLaneReroute id="161416660#3_0" disallow="passenger motorcycle taxi bus truck delivery emergency"/>
+    </interval>
+  </rerouter>
+  <!-- =-= 5) BROKEN-DOWN TRUCK: lane 0 closed 900s..2100s =-= -->
+  <!-- =-= POI markers visualizing each incident in sumo-gui =-= -->
+  <poi id="incident_accident_major" name="ACCIDENT (closure 10–30 min)" type="incident" color="1.0,0.0,0.0,1.0" layer="20" width="50" height="50" x="1654.16" y="1247.86"/>
+  <poi id="incident_accident_minor1" name="Minor accident" type="incident" color="1.0,0.4,0.0,1.0" layer="20" width="35" height="35" x="131.24" y="811.05"/>
+  <poi id="incident_construction" name="CONSTRUCTION ZONE" type="incident" color="1.0,0.85,0.0,1.0" layer="20" width="45" height="45" x="2669.37" y="443.34"/>
+  <poi id="incident_pothole" name="Bad road / pothole" type="incident" color="0.5,0.3,0.1,1.0" layer="20" width="30" height="30" x="1548.42" y="210.29"/>
+  <poi id="incident_broken_truck" name="Broken-down truck" type="incident" color="1.0,0.55,0.0,1.0" layer="20" width="35" height="35" x="794.18" y="1552.84"/>
+  <!-- =-= Stopped vehicles physically visualizing incidents =-= -->
+  <vehicle id="stopped_acc_major" type="wrecked_car" depart="599" departLane="0" departSpeed="0" departPos="30">
+    <route edges="360861358#0"/>
+    <stop lane="360861358#0_0" startPos="25" endPos="60" duration="1200" parking="false" triggered="false"/>
+  </vehicle>
+  <vehicle id="stopped_acc_minor1" type="wrecked_car" depart="1199" departLane="0" departSpeed="0" departPos="20">
+    <route edges="764500256#1"/>
+    <stop lane="764500256#1_0" startPos="15" endPos="35" duration="600" parking="false" triggered="false"/>
+  </vehicle>
+  <vehicle id="stopped_broken_truck" type="broken_truck" depart="899" departLane="0" departSpeed="0" departPos="30">
+    <route edges="161416660#3"/>
+    <stop lane="161416660#3_0" startPos="25" endPos="60" duration="1200" parking="false" triggered="false"/>
+  </vehicle>
+</additional>

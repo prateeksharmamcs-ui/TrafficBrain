@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Eclipse SUMO config — Indian heterogeneous traffic, fully calibrated.
+
+  Bangalore CBD network (MG Road / Cubbon Park / Vidhana Soudha area).
+
+  Includes everything:
+    * 13 vehicle classes (cycle, moped, motorcycle, delivery, auto, car, cab,
+      tractor, truck, bus, ambulance, police, fire)
+    * 2 pedestrian types (jaywalker, cautious)
+    * Sublane lateral resolution 0.4m (lane-less driving)
+    * Wrong-side overtaking (lcOpposite)
+    * Signal jumping (per-class jmDriveAfterRedTime)
+    * Bumper-to-bumper following (small minGap, low tau)
+    * Imperfect driving (sigma 0.5-0.8 per literature)
+    * Aggressive lane changes (lcAssertive 1.0-6.0 per class)
+    * 5 incident scenarios (major/minor accidents, construction, pothole)
+    * Bluelight preemption for ambulance / police / fire
+
+  Run:
+    sumo-gui -c indian.sumocfg
+-->
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="bangalore.net.xml"/>
+        <route-files value="routes_cycle.xml,routes_moped.xml,routes_motorcycle.xml,routes_delivery.xml,routes_auto.xml,routes_car.xml,routes_cab.xml,routes_tractor.xml,routes_truck.xml,routes_bus.xml,routes_ambulance.xml,routes_police.xml,routes_fire.xml,routes_pedestrian.xml"/>
+        <additional-files value="indian.types.add.xml,bangalore.poly.xml,bangalore.pois.add.xml,bangalore.incidents.add.xml,bangalore.malfunctions.add.xml"/>
+    </input>
+
+    <gui_only>
+        <gui-settings-file value="bangalore.gui.xml"/>
+    </gui_only>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="1.0"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <!-- Lane-less driving: 0.4m lateral resolution. Smaller = finer
+             sublane drift, more compute. 0.4 is the sweet spot per literature. -->
+        <lateral-resolution value="0.4"/>
+        <lanechange.overtake-right value="true"/>
+        <collision.action value="warn"/>
+        <collision.mingap-factor value="0.0"/>
+        <time-to-teleport value="600"/>
+        <!-- Pedestrian model: striping (realistic, supports jaywalking).      -->
+        <pedestrian.model value="striping"/>
+        <pedestrian.striping.dawdling value="0.4"/>
+        <pedestrian.striping.stripe-width value="0.55"/>
+        <pedestrian.striping.jamtime value="20"/>
+    </processing>
+
+    <routing>
+        <device.rerouting.probability value="0.20"/>
+        <device.rerouting.period value="60"/>
+    </routing>
+
+    <emergency>
+        <device.bluelight.explicit value="ambulance police fire"/>
+    </emergency>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+        <duration-log.statistics value="true"/>
+    </report>
+
+</configuration>

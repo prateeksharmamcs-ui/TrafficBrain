@@ -1,0 +1,474 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<additional>
+  <!-- Lucknow named places — auto-extracted from OSM. Each <poi> has a `name` attribute that sumo-gui will show as a label when 'Show POI Names' is enabled. Categories are encoded via the `type` attribute and displayed via per-type colors. -->
+  <poi id="poi_chowk_0" name="Safina Plaza Junction" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="2810.16" y="849.55"/>
+  <poi id="poi_shop_1" name="Koshy's" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2204.30" y="440.78"/>
+  <poi id="poi_police_2" name="Cubbon Park Police Station" type="police" color="30,80,200,255" layer="8" width="18" height="18" x="1863.81" y="504.62"/>
+  <poi id="poi_shop_3" name="Hard Rock Cafe" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2204.15" y="506.51"/>
+  <poi id="poi_chowk_4" name="Park Plaza Junction" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="2152.28" y="1346.19"/>
+  <poi id="poi_shop_5" name="Temple of The Senses" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2353.33" y="383.80"/>
+  <poi id="poi_shop_6" name="Indian Coffee House" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2615.26" y="324.08"/>
+  <poi id="poi_shop_7" name="Blossom" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2568.35" y="393.79"/>
+  <poi id="poi_bank_8" name="Syndicate Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1481.30" y="1317.11"/>
+  <poi id="poi_bank_9" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1548.65" y="1132.44"/>
+  <poi id="poi_shop_10" name="Bowring Stall" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2198.27" y="383.56"/>
+  <poi id="poi_bank_11" name="Kotak Mahindra Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1968.88" y="503.21"/>
+  <poi id="poi_shop_12" name="Subway" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1777.17" y="457.75"/>
+  <poi id="poi_shop_13" name="McDonald's" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1875.61" y="452.54"/>
+  <poi id="poi_shop_14" name="Mathsyadarshini (Fish Canteen)" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="814.23" y="384.53"/>
+  <poi id="poi_bank_15" name="Dhanlaxmi Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1786.33" y="379.58"/>
+  <poi id="poi_chowk_16" name="Gate 4: Corporation Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="1556.65" y="388.88"/>
+  <poi id="poi_bank_17" name="Yes Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1755.83" y="438.46"/>
+  <poi id="poi_hotel_18" name="The Capitol" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="1435.13" y="1164.37"/>
+  <poi id="poi_shop_19" name="Museum Canteen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1571.57" y="347.82"/>
+  <poi id="poi_shop_20" name="Canteen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1503.50" y="957.64"/>
+  <poi id="poi_shop_21" name="Parkview Hotel" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="860.93" y="451.28"/>
+  <poi id="poi_hotel_22" name="Legislatures' Home" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="945.34" y="1293.21"/>
+  <poi id="poi_tourism_23" name="Applied DNA" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2158.75" y="529.86"/>
+  <poi id="poi_chowk_24" name="KR Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="600.91" y="221.54"/>
+  <poi id="poi_shop_25" name="Hotel Empire" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2342.24" y="907.88"/>
+  <poi id="poi_shop_26" name="Sanman Veg" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1721.83" y="1443.52"/>
+  <poi id="poi_shop_27" name="Hotel Vinitha" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2367.67" y="1229.11"/>
+  <poi id="poi_shop_28" name="Ebony" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2604.97" y="415.06"/>
+  <poi id="poi_hotel_29" name="The Infantry Hotel" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2529.83" y="976.93"/>
+  <poi id="poi_hospital_30" name="Mallya Audikesh Diagnostics Center" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2167.09" y="1090.58"/>
+  <poi id="poi_shop_31" name="Highgates Hotel" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2358.53" y="413.97"/>
+  <poi id="poi_shop_32" name="Nike" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="480.16" y="1291.10"/>
+  <poi id="poi_hotel_33" name="Hotel Ramada" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2094.92" y="1389.83"/>
+  <poi id="poi_shop_34" name="Eden Park" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1895.71" y="1270.55"/>
+  <poi id="poi_shop_35" name="India Coffee House" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1462.93" y="1174.07"/>
+  <poi id="poi_shop_36" name="Gem Plaza" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2539.80" y="970.68"/>
+  <poi id="poi_worship_37" name="Dandu Maramma Temple" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2196.46" y="1449.10"/>
+  <poi id="poi_shop_38" name="Ruby Tuesday" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2671.71" y="340.77"/>
+  <poi id="poi_shop_39" name="Paris Panini" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2602.66" y="347.95"/>
+  <poi id="poi_shop_40" name="Rice Bowl" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1983.40" y="349.20"/>
+  <poi id="poi_shop_41" name="Nisarga" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1424.77" y="1251.83"/>
+  <poi id="poi_shop_42" name="Toscano" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2354.85" y="378.98"/>
+  <poi id="poi_shop_43" name="Three Quarter Chinese" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2638.44" y="320.25"/>
+  <poi id="poi_shop_44" name="Blossom Book House" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2612.12" y="354.76"/>
+  <poi id="poi_shop_45" name="Empire" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2345.83" y="417.03"/>
+  <poi id="poi_shop_46" name="Coconut Grove" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2513.82" y="405.52"/>
+  <poi id="poi_chowk_47" name="Anil Kumble Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="2254.34" y="672.75"/>
+  <poi id="poi_education_48" name="CMS" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="498.98" y="881.21"/>
+  <poi id="poi_shop_49" name="High Court Canteen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1337.38" y="810.08"/>
+  <poi id="poi_shop_50" name="Tafe Access - Skoda" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2227.43" y="316.96"/>
+  <poi id="poi_hotel_51" name="The Monarch Luxor Hotel" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2579.77" y="947.60"/>
+  <poi id="poi_shop_52" name="K.C. Das" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2237.70" y="467.11"/>
+  <poi id="poi_shop_53" name="Noor and co" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2295.29" y="1017.41"/>
+  <poi id="poi_shop_54" name="Church Street Social" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2327.07" y="456.41"/>
+  <poi id="poi_shop_55" name="Joyalukkas" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2394.95" y="486.35"/>
+  <poi id="poi_shop_56" name="Sreeraj Lassi Bar" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2396.80" y="1415.33"/>
+  <poi id="poi_shop_57" name="Sara: The Silk Store" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2328.50" y="470.18"/>
+  <poi id="poi_bank_58" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2530.78" y="462.45"/>
+  <poi id="poi_shop_59" name="Cafe Coffee Day" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2544.89" y="456.80"/>
+  <poi id="poi_shop_60" name="The Raymond Shop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2577.66" y="451.73"/>
+  <poi id="poi_shop_61" name="Lakeview Milk Bar" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2447.93" y="480.67"/>
+  <poi id="poi_bank_62" name="Canara Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1326.50" y="823.75"/>
+  <poi id="poi_shop_63" name="KGID Canteen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1568.57" y="1128.85"/>
+  <poi id="poi_shop_64" name="National Motors" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2204.51" y="1082.08"/>
+  <poi id="poi_shop_65" name="Santosh Chat" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2191.57" y="1077.63"/>
+  <poi id="poi_shop_66" name="Sri Rama Battery Point" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2250.77" y="1042.91"/>
+  <poi id="poi_bank_67" name="Canara Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2396.08" y="1298.41"/>
+  <poi id="poi_area_68" name="Tasker Town" type="area" color="80,80,80,180" layer="3" width="30" height="30" x="2670.50" y="947.06"/>
+  <poi id="poi_bank_69" name="Abu Dhabi Commercial Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2482.48" y="386.53"/>
+  <poi id="poi_shop_70" name="Navrathan Jeweler" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2512.54" y="465.10"/>
+  <poi id="poi_bank_71" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2515.90" y="465.25"/>
+  <poi id="poi_bank_72" name="Canara Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2541.17" y="420.88"/>
+  <poi id="poi_shop_73" name="Marico Cotton Industries Emporium" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2581.96" y="447.92"/>
+  <poi id="poi_bank_74" name="UCO Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2622.24" y="439.35"/>
+  <poi id="poi_shop_75" name="Titan World" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2693.55" y="426.51"/>
+  <poi id="poi_shop_76" name="Hum India" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2447.41" y="392.72"/>
+  <poi id="poi_shop_77" name="Bheema's" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2434.00" y="393.75"/>
+  <poi id="poi_shop_78" name="Mainland China" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2415.93" y="399.28"/>
+  <poi id="poi_shop_79" name="Oh! Calcutta" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2426.58" y="397.79"/>
+  <poi id="poi_shop_80" name="Desi Vdesi" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2399.73" y="431.80"/>
+  <poi id="poi_shop_81" name="C# chicken" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2396.64" y="432.34"/>
+  <poi id="poi_shop_82" name="Baskin-Robbins" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2393.82" y="432.88"/>
+  <poi id="poi_shop_83" name="Hooked" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2383.80" y="434.48"/>
+  <poi id="poi_shop_84" name="Matsya" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2391.15" y="433.01"/>
+  <poi id="poi_shop_85" name="KaatiZone" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2386.27" y="433.92"/>
+  <poi id="poi_shop_86" name="E. K. G. &amp; Son" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2376.48" y="433.89"/>
+  <poi id="poi_shop_87" name="The Entertainment Store" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2372.17" y="435.07"/>
+  <poi id="poi_shop_88" name="Bundle Company" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2361.64" y="440.53"/>
+  <poi id="poi_shop_89" name="Khanate" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2304.77" y="451.99"/>
+  <poi id="poi_shop_90" name="Mobile Shop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2301.71" y="452.10"/>
+  <poi id="poi_shop_91" name="G G Welling" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2339.64" y="505.89"/>
+  <poi id="poi_shop_92" name="Mulani Optics" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2343.14" y="505.06"/>
+  <poi id="poi_shop_93" name="Indiana Crockery" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2415.68" y="487.42"/>
+  <poi id="poi_shop_94" name="D'Decor" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2428.37" y="485.24"/>
+  <poi id="poi_shop_95" name="Zoroy Luxury Chocolate" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2285.82" y="455.11"/>
+  <poi id="poi_shop_96" name="visas9.com" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2288.36" y="457.36"/>
+  <poi id="poi_shop_97" name="Paresh Lamba Signatures" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2330.11" y="503.93"/>
+  <poi id="poi_hotel_98" name="Sri Lakshmi Comforts" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2285.60" y="471.66"/>
+  <poi id="poi_shop_99" name="Coolwell Electrix" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2290.22" y="501.93"/>
+  <poi id="poi_bank_100" name="Union Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2329.04" y="503.20"/>
+  <poi id="poi_police_101" name="Vidhana Soudha Police Station" type="police" color="30,80,200,255" layer="8" width="18" height="18" x="786.83" y="619.06"/>
+  <poi id="poi_bank_102" name="Syndicate Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="778.24" y="633.15"/>
+  <poi id="poi_worship_103" name="Sri Ramanjaneyaswamy Temple" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="740.31" y="640.28"/>
+  <poi id="poi_bank_104" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="737.50" y="719.36"/>
+  <poi id="poi_govt_105" name="Arbitration Center Bengaluru" type="govt" color="120,30,30,255" layer="7" width="18" height="18" x="512.20" y="1268.03"/>
+  <poi id="poi_tourism_106" name="Muscle Power Exhibit" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1098.63" y="1389.91"/>
+  <poi id="poi_shop_107" name="Infantry Road Furniture Market" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2496.98" y="1036.69"/>
+  <poi id="poi_shop_108" name="Dasaprakash" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2366.05" y="540.40"/>
+  <poi id="poi_shop_109" name="The Book Room" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2174.09" y="527.05"/>
+  <poi id="poi_shop_110" name="The Bangalore Ham Shop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2351.68" y="503.95"/>
+  <poi id="poi_shop_111" name="InMark Factory Outlet" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2302.06" y="1038.75"/>
+  <poi id="poi_tourism_112" name="Sree Balaji Art Gallery" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2281.70" y="1019.85"/>
+  <poi id="poi_shop_113" name="New Heritage Collection" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2276.16" y="1023.53"/>
+  <poi id="poi_shop_114" name="Redington" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2277.07" y="1019.80"/>
+  <poi id="poi_shop_115" name="Asma" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2202.83" y="1068.20"/>
+  <poi id="poi_hospital_116" name="Green Apple" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2175.18" y="1079.92"/>
+  <poi id="poi_bank_117" name="Bank of Baroda" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2224.39" y="1060.86"/>
+  <poi id="poi_shop_118" name="Sultania Arts Emporium" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2235.56" y="1058.67"/>
+  <poi id="poi_shop_119" name="PC Mallappa &amp; Co" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2207.69" y="1042.33"/>
+  <poi id="poi_shop_120" name="Stationery shop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2188.47" y="1120.93"/>
+  <poi id="poi_bank_121" name="Lakshmi Vilasa Bank Ltd" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2192.95" y="1046.93"/>
+  <poi id="poi_bank_122" name="Amanath Co-op Bank Ltd" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2345.72" y="1213.57"/>
+  <poi id="poi_shop_123" name="Imaad" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2276.03" y="1195.05"/>
+  <poi id="poi_shop_124" name="Prestige Interiors" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2217.26" y="1205.80"/>
+  <poi id="poi_shop_125" name="Aman Trading Co" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2184.95" y="1216.69"/>
+  <poi id="poi_shop_126" name="Best Auto Traders" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2184.95" y="1216.69"/>
+  <poi id="poi_shop_127" name="Hotel Metropole" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2340.95" y="996.19"/>
+  <poi id="poi_shop_128" name="Elite Furnishers" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2301.75" y="1016.36"/>
+  <poi id="poi_shop_129" name="Light &amp; Style" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2307.60" y="1012.86"/>
+  <poi id="poi_shop_130" name="Sree Balaji Plywoods" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2326.86" y="1007.91"/>
+  <poi id="poi_shop_131" name="Mandovi Motors" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2376.82" y="1133.13"/>
+  <poi id="poi_bank_132" name="Indian Overseas Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2279.53" y="954.37"/>
+  <poi id="poi_bank_133" name="Karnataka State Co-operative Apex Bank Ltd" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2269.88" y="1195.53"/>
+  <poi id="poi_bank_134" name="Indian Overseas Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2294.46" y="926.84"/>
+  <poi id="poi_education_135" name="Stracey Memorial Composite PU College" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="2276.62" y="356.41"/>
+  <poi id="poi_hospital_136" name="Sanjeevani Netralaya" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="1842.04" y="1156.21"/>
+  <poi id="poi_hospital_137" name="CGHS Dispensary No.1" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2386.19" y="984.77"/>
+  <poi id="poi_hospital_138" name="J S Homoeo House" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2354.47" y="1172.07"/>
+  <poi id="poi_hospital_139" name="Nathans Vet Pharma Centre" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="1945.84" y="510.07"/>
+  <poi id="poi_hospital_140" name="Mahaveer Ayur &amp; Homoeo" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2483.32" y="1074.62"/>
+  <poi id="poi_hospital_141" name="Balaji Vaidyasala" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2362.75" y="1078.69"/>
+  <poi id="poi_hospital_142" name="T. K. Diagnostic Centre" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="1868.74" y="1399.56"/>
+  <poi id="poi_hospital_143" name="elbitdiagnostics" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="1673.20" y="1291.64"/>
+  <poi id="poi_hospital_144" name="Medinova" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2157.39" y="1101.44"/>
+  <poi id="poi_hospital_145" name="Vagh Eye Centre" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2648.62" y="926.53"/>
+  <poi id="poi_shop_146" name="The Grand Taj" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2364.58" y="1085.63"/>
+  <poi id="poi_shop_147" name="Tiger Trail" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1875.41" y="1358.24"/>
+  <poi id="poi_shop_148" name="Impering" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2386.60" y="1163.95"/>
+  <poi id="poi_shop_149" name="Sporting Goods Shop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2665.59" y="1216.19"/>
+  <poi id="poi_shop_150" name="Twenty Twenty sports" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2641.17" y="421.56"/>
+  <poi id="poi_shop_151" name="Kynkyny Art" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1372.39" y="1291.58"/>
+  <poi id="poi_bank_152" name="Allahabad Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2212.70" y="1456.97"/>
+  <poi id="poi_shop_153" name="ethik" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2444.11" y="420.85"/>
+  <poi id="poi_shop_154" name="Livspace.com" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2203.86" y="443.19"/>
+  <poi id="poi_bank_155" name="Axis Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1679.96" y="1487.01"/>
+  <poi id="poi_shop_156" name="Sultan Kashmir Cottage Emporium" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1669.64" y="1497.08"/>
+  <poi id="poi_shop_157" name="Nandini" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1006.16" y="1414.48"/>
+  <poi id="poi_tourism_158" name="Peninsular Gneiss" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1756.28" y="660.09"/>
+  <poi id="poi_shop_159" name="Ligne Roset" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1680.59" y="1209.36"/>
+  <poi id="poi_hotel_160" name="The Chancery Hotel" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="1962.06" y="449.07"/>
+  <poi id="poi_chowk_161" name="Maharani College, KR Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="498.34" y="586.02"/>
+  <poi id="poi_chowk_162" name="Maharani College, KR Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="515.92" y="578.99"/>
+  <poi id="poi_chowk_163" name="Maharani College, KR Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="488.24" y="597.93"/>
+  <poi id="poi_tourism_164" name="Bengaluru Logo" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1065.14" y="525.49"/>
+  <poi id="poi_station_165" name="Cubbon Park" type="station" color="20,40,120,255" layer="9" width="22" height="22" x="1774.88" y="1025.96"/>
+  <poi id="poi_station_166" name="Dr. B. R. Ambedkar Station, Vidhana Soudha" type="station" color="20,40,120,255" layer="9" width="22" height="22" x="1132.90" y="774.15"/>
+  <poi id="poi_station_167" name="Sir M. Visvesvaraya Stn., Central College" type="station" color="20,40,120,255" layer="9" width="22" height="22" x="332.36" y="298.63"/>
+  <poi id="poi_bank_168" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2452.21" y="415.78"/>
+  <poi id="poi_shop_169" name="GK Vale" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2469.82" y="388.40"/>
+  <poi id="poi_shop_170" name="eat.fit" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2479.59" y="387.20"/>
+  <poi id="poi_shop_171" name="Brik Oven" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2622.64" y="344.82"/>
+  <poi id="poi_shop_172" name="Nisarga" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1410.18" y="1306.60"/>
+  <poi id="poi_shop_173" name="ASEAN - On The Edge" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2593.70" y="426.26"/>
+  <poi id="poi_shop_174" name="Tonique" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1952.61" y="512.82"/>
+  <poi id="poi_hospital_175" name="Bowring and Lady Curzon Hospitals Blood Bank" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2458.57" y="1184.11"/>
+  <poi id="poi_hospital_176" name="Government Haji Sir Ismail Sait Gosha Hospital Blood Bank" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="1966.39" y="1348.20"/>
+  <poi id="poi_hospital_177" name="Bangalore Piles Clinic" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2410.89" y="1418.13"/>
+  <poi id="poi_chowk_178" name="KR Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="592.60" y="428.92"/>
+  <poi id="poi_chowk_179" name="Maharani College, KR Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="510.80" y="555.60"/>
+  <poi id="poi_bank_180" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1153.36" y="633.17"/>
+  <poi id="poi_shop_181" name="Annapurneshwari Canteen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="745.93" y="264.26"/>
+  <poi id="poi_bank_182" name="Corporation Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="499.19" y="1298.56"/>
+  <poi id="poi_shop_183" name="Nandini Milk Parlour" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="645.03" y="370.55"/>
+  <poi id="poi_hotel_184" name="The Chevron" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="1401.74" y="1277.93"/>
+  <poi id="poi_area_185" name="Fair Field Layout" type="area" color="80,80,80,180" layer="3" width="30" height="30" x="544.71" y="1503.86"/>
+  <poi id="poi_shop_186" name="LORE" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="535.06" y="935.23"/>
+  <poi id="poi_shop_187" name="Tijuori" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="516.25" y="909.15"/>
+  <poi id="poi_shop_188" name="Gangotri" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="721.13" y="1450.82"/>
+  <poi id="poi_shop_189" name="metercube" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2247.30" y="422.15"/>
+  <poi id="poi_chowk_190" name="KR Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="595.21" y="421.47"/>
+  <poi id="poi_shop_191" name="Mandarin Box" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2391.40" y="405.91"/>
+  <poi id="poi_shop_192" name="Burger Seigneur" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2315.63" y="396.01"/>
+  <poi id="poi_shop_193" name="Hopcoms Juice Stand" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1332.55" y="340.06"/>
+  <poi id="poi_shop_194" name="Go Green Organic's Nest" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1536.57" y="422.28"/>
+  <poi id="poi_shop_195" name="Hopcoms Juice Stand" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1521.42" y="436.45"/>
+  <poi id="poi_shop_196" name="Jaivik Mall" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1483.18" y="473.97"/>
+  <poi id="poi_shop_197" name="DCR Cafe &amp; Restaurant" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2328.32" y="547.73"/>
+  <poi id="poi_bank_198" name="Canara Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1760.50" y="1093.08"/>
+  <poi id="poi_shop_199" name="Goobe's Books" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2286.93" y="461.78"/>
+  <poi id="poi_shop_200" name="The Bookworm" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2653.12" y="288.56"/>
+  <poi id="poi_shop_201" name="Luckhnow Street" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2249.80" y="465.40"/>
+  <poi id="poi_shop_202" name="Coconut Water" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1707.53" y="965.45"/>
+  <poi id="poi_tourism_203" name="Railway Locomotive" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1084.81" y="1479.69"/>
+  <poi id="poi_bank_204" name="Kotak Mahindra Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1952.49" y="1168.95"/>
+  <poi id="poi_bank_205" name="HDFC Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1978.96" y="1157.37"/>
+  <poi id="poi_shop_206" name="Suzuki" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2046.35" y="1130.28"/>
+  <poi id="poi_shop_207" name="Millenium Lifestyle" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2033.89" y="1096.30"/>
+  <poi id="poi_shop_208" name="Light Art Studio" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2090.58" y="1077.50"/>
+  <poi id="poi_bank_209" name="HDFC Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2185.29" y="1011.91"/>
+  <poi id="poi_shop_210" name="Blue Tokai" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2386.44" y="1053.75"/>
+  <poi id="poi_shop_211" name="Sapna furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2396.39" y="1098.98"/>
+  <poi id="poi_shop_212" name="Sapna Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2360.06" y="1063.75"/>
+  <poi id="poi_shop_213" name="Victory Furnitures" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2343.26" y="1027.42"/>
+  <poi id="poi_shop_214" name="Sahil Wood Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2354.38" y="1049.95"/>
+  <poi id="poi_shop_215" name="Bilal Bakery" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2277.41" y="1473.61"/>
+  <poi id="poi_shop_216" name="Artzo" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2289.19" y="454.24"/>
+  <poi id="poi_bank_217" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2378.51" y="461.02"/>
+  <poi id="poi_shop_218" name="Zed The Baker" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2327.41" y="482.86"/>
+  <poi id="poi_tourism_219" name="Wings" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="628.80" y="362.28"/>
+  <poi id="poi_bank_220" name="Indian Overseas Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1794.61" y="1217.69"/>
+  <poi id="poi_shop_221" name="The Pizza Bakery" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2542.12" y="401.58"/>
+  <poi id="poi_shop_222" name="Pit Stop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2437.22" y="417.42"/>
+  <poi id="poi_shop_223" name="Kamat Vegetarian Restaurant" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2661.53" y="1140.77"/>
+  <poi id="poi_hotel_224" name="Kamat’s Hotel Mayura" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2664.50" y="1152.29"/>
+  <poi id="poi_hospital_225" name="Sure Smile" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2647.32" y="1119.44"/>
+  <poi id="poi_shop_226" name="Silk Garden" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2675.91" y="1096.04"/>
+  <poi id="poi_shop_227" name="Zaim Jewels" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2663.91" y="1102.46"/>
+  <poi id="poi_shop_228" name="Family Shopping Mart" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2622.91" y="905.48"/>
+  <poi id="poi_bank_229" name="Karnataka Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2643.64" y="894.71"/>
+  <poi id="poi_bank_230" name="Muthoot Finance" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2646.86" y="882.82"/>
+  <poi id="poi_bank_231" name="Axis Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2650.16" y="920.23"/>
+  <poi id="poi_shop_232" name="Pet Planet" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2687.31" y="1092.05"/>
+  <poi id="poi_shop_233" name="Xerox &amp; Mobile Shop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2686.72" y="1058.94"/>
+  <poi id="poi_bank_234" name="Canara Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2698.60" y="875.00"/>
+  <poi id="poi_shop_235" name="Sony Heritage" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2688.76" y="1066.15"/>
+  <poi id="poi_bank_236" name="South Indian Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2690.69" y="1049.80"/>
+  <poi id="poi_shop_237" name="Ateeq Haj Tours and Travels" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2657.63" y="1030.00"/>
+  <poi id="poi_shop_238" name="Springfit Matresses" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2661.07" y="1035.79"/>
+  <poi id="poi_education_239" name="Eloor Lending Libraries" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="2606.69" y="1015.42"/>
+  <poi id="poi_tourism_240" name="Gallery G" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1916.68" y="297.54"/>
+  <poi id="poi_shop_241" name="Sreeraja Rajeswari Agencies" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2651.05" y="931.96"/>
+  <poi id="poi_shop_242" name="Rahul Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2472.06" y="1037.21"/>
+  <poi id="poi_bank_243" name="Indian Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2481.54" y="1098.16"/>
+  <poi id="poi_bank_244" name="State Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2521.77" y="1095.69"/>
+  <poi id="poi_shop_245" name="One Stop Party Shop" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2561.07" y="966.13"/>
+  <poi id="poi_bank_246" name="J &amp; K Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2517.37" y="972.99"/>
+  <poi id="poi_shop_247" name="Matrix" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2468.71" y="955.03"/>
+  <poi id="poi_shop_248" name="Mega Brands" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2539.16" y="976.12"/>
+  <poi id="poi_shop_249" name="Rahul Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2455.21" y="984.05"/>
+  <poi id="poi_shop_250" name="Foam Products" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2486.57" y="949.63"/>
+  <poi id="poi_shop_251" name="MF Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2458.87" y="995.00"/>
+  <poi id="poi_shop_252" name="Rich Look" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2496.75" y="1117.65"/>
+  <poi id="poi_hospital_253" name="Jain Medicals" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2479.74" y="1135.06"/>
+  <poi id="poi_shop_254" name="Star Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2461.84" y="1139.80"/>
+  <poi id="poi_shop_255" name="Oak Town" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2418.38" y="1147.33"/>
+  <poi id="poi_shop_256" name="Hotel Swapna Sagara" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2391.31" y="1151.76"/>
+  <poi id="poi_shop_257" name="Swapna Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2383.64" y="1140.45"/>
+  <poi id="poi_shop_258" name="SR Bakery &amp; Fast Food" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2467.76" y="1137.62"/>
+  <poi id="poi_shop_259" name="Galaxy Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2352.97" y="1036.82"/>
+  <poi id="poi_shop_260" name="Sriram Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2369.06" y="1070.79"/>
+  <poi id="poi_shop_261" name="New Sun Shine Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2334.14" y="1005.79"/>
+  <poi id="poi_shop_262" name="Quality Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2360.29" y="997.30"/>
+  <poi id="poi_shop_263" name="Sunrise Furnishers" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2378.61" y="991.47"/>
+  <poi id="poi_shop_264" name="Fortune Wood Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2427.62" y="994.25"/>
+  <poi id="poi_shop_265" name="Ocean Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2407.80" y="1135.38"/>
+  <poi id="poi_shop_266" name="Novel Furnitures" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2365.08" y="1067.84"/>
+  <poi id="poi_shop_267" name="Citizen Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2372.27" y="993.12"/>
+  <poi id="poi_shop_268" name="Green Oak Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2434.44" y="991.96"/>
+  <poi id="poi_shop_269" name="Royal Furniture" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2364.53" y="1064.75"/>
+  <poi id="poi_shop_270" name="Razak’s Furnishers &amp; Interior Decorators" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2365.37" y="995.88"/>
+  <poi id="poi_chowk_271" name="Basaveshwara Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="605.14" y="1112.73"/>
+  <poi id="poi_education_272" name="Bowring Institute Library" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="2090.99" y="294.55"/>
+  <poi id="poi_shop_273" name="The Konkan" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2239.37" y="474.11"/>
+  <poi id="poi_shop_274" name="Lamborghini" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1975.06" y="490.40"/>
+  <poi id="poi_shop_275" name="DesignCafe" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2201.43" y="437.09"/>
+  <poi id="poi_shop_276" name="Blini Bistro" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2482.42" y="380.43"/>
+  <poi id="poi_shop_277" name="LUPA" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2541.20" y="440.52"/>
+  <poi id="poi_shop_278" name="Calistta" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1655.14" y="1517.56"/>
+  <poi id="poi_bank_279" name="IDFC First Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1636.48" y="1468.30"/>
+  <poi id="poi_shop_280" name="Milano" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2304.01" y="420.84"/>
+  <poi id="poi_worship_281" name="Sri Meenakshi Amman Koil" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2694.87" y="1365.00"/>
+  <poi id="poi_shop_282" name="HOPCOMS" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1949.43" y="1412.19"/>
+  <poi id="poi_shop_283" name="Nandini Milk Parlour" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1941.15" y="1424.47"/>
+  <poi id="poi_shop_284" name="O'ver Coffee" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1997.39" y="364.19"/>
+  <poi id="poi_education_285" name="MAP Library" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="1700.65" y="314.44"/>
+  <poi id="poi_shop_286" name="MAP Cafe" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1691.59" y="325.92"/>
+  <poi id="poi_shop_287" name="Toyota" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1800.14" y="1526.59"/>
+  <poi id="poi_hotel_288" name="Locul Hostel Central" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2305.02" y="451.00"/>
+  <poi id="poi_shop_289" name="Biggies Burger" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2357.06" y="451.70"/>
+  <poi id="poi_shop_290" name="Daily Sushi" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2327.37" y="478.74"/>
+  <poi id="poi_shop_291" name="The Caffeine Baar" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2305.24" y="456.09"/>
+  <poi id="poi_shop_292" name="Suryawanshi" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2252.33" y="427.12"/>
+  <poi id="poi_shop_293" name="Toni &amp; Guy" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2311.59" y="406.82"/>
+  <poi id="poi_shop_294" name="Paragon" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2300.29" y="399.48"/>
+  <poi id="poi_shop_295" name="Cumulus" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1697.44" y="308.61"/>
+  <poi id="poi_shop_296" name="HOPCOMS" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="993.36" y="349.34"/>
+  <poi id="poi_shop_297" name="Ticket Booth" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="980.04" y="1412.26"/>
+  <poi id="poi_bank_298" name="Bank of Baroda" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="577.12" y="1380.36"/>
+  <poi id="poi_shop_299" name="Subway" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2288.73" y="419.54"/>
+  <poi id="poi_shop_300" name="The Doner Company" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2277.36" y="421.91"/>
+  <poi id="poi_shop_301" name="Rolls Mania" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2267.21" y="424.03"/>
+  <poi id="poi_shop_302" name="The Crepe Cafe" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2259.20" y="425.69"/>
+  <poi id="poi_shop_303" name="Kunafa Bytes" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2255.93" y="426.37"/>
+  <poi id="poi_shop_304" name="Teju Fry'd" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2282.76" y="420.79"/>
+  <poi id="poi_shop_305" name="Tadka Singh" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2272.14" y="422.99"/>
+  <poi id="poi_shop_306" name="Shenzhen Kitchen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2263.54" y="424.79"/>
+  <poi id="poi_bank_307" name="IndusInd Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2350.90" y="392.82"/>
+  <poi id="poi_shop_308" name="Roomali" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2390.03" y="395.76"/>
+  <poi id="poi_shop_309" name="ZEST" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1981.05" y="338.27"/>
+  <poi id="poi_shop_310" name="Muro" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2385.24" y="323.95"/>
+  <poi id="poi_shop_311" name="22 Luna" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2498.23" y="322.43"/>
+  <poi id="poi_shop_312" name="Lime Light" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2326.89" y="490.74"/>
+  <poi id="poi_govt_313" name="Debts Recovery Tribunal 1 and 2" type="govt" color="120,30,30,255" layer="7" width="18" height="18" x="1631.40" y="999.75"/>
+  <poi id="poi_govt_314" name="Commercial Court Complex" type="govt" color="120,30,30,255" layer="7" width="18" height="18" x="1636.17" y="997.32"/>
+  <poi id="poi_shop_315" name="Cafe Coffee Day" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2604.27" y="437.82"/>
+  <poi id="poi_shop_316" name="The Wine Supply Depot" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2221.21" y="291.71"/>
+  <poi id="poi_shop_317" name="Caffe Macs" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1624.48" y="1154.04"/>
+  <poi id="poi_shop_318" name="Bangalore Thindies" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2498.21" y="1058.74"/>
+  <poi id="poi_tourism_319" name="BLR Design Centre" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2337.05" y="452.85"/>
+  <poi id="poi_shop_320" name="Moglu" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2237.51" y="401.89"/>
+  <poi id="poi_shop_321" name="Sreeraj Lassi Bar" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="709.23" y="1277.98"/>
+  <poi id="poi_education_322" name="Central College" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="337.32" y="362.37"/>
+  <poi id="poi_education_323" name="Maharani's Science College for Women" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="301.13" y="858.79"/>
+  <poi id="poi_shop_324" name="Coorg Story's" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1698.81" y="1017.75"/>
+  <poi id="poi_shop_325" name="Sozo Skyline" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1725.30" y="332.49"/>
+  <poi id="poi_shop_326" name="Hotel Aaradhya Donne Biryani" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2443.72" y="415.72"/>
+  <poi id="poi_shop_327" name="Gopizza" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2618.14" y="435.48"/>
+  <poi id="poi_shop_328" name="T Super Market" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2478.98" y="381.99"/>
+  <poi id="poi_bank_329" name="IndusInd Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2437.01" y="476.82"/>
+  <poi id="poi_shop_330" name="Aptronix" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2527.70" y="449.71"/>
+  <poi id="poi_shop_331" name="Atum Life" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2513.73" y="449.47"/>
+  <poi id="poi_bank_332" name="Union Bank of India" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="2328.05" y="474.11"/>
+  <poi id="poi_shop_333" name="MG" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1992.51" y="391.78"/>
+  <poi id="poi_shop_334" name="Electronic Devices" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2349.58" y="496.40"/>
+  <poi id="poi_tourism_335" name="Working Class Unbound" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2528.77" y="493.85"/>
+  <poi id="poi_tourism_336" name="Lead" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2524.01" y="496.91"/>
+  <poi id="poi_tourism_337" name="At Rest, At Last" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2515.28" y="496.12"/>
+  <poi id="poi_tourism_338" name="Science And Technology Takes Off" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2436.55" y="514.57"/>
+  <poi id="poi_tourism_339" name="Equal Love" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2407.81" y="526.26"/>
+  <poi id="poi_tourism_340" name="Safarnama" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="2397.48" y="527.69"/>
+  <poi id="poi_shop_341" name="Honda" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1971.49" y="277.31"/>
+  <poi id="poi_shop_342" name="Rainbow General Store" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1888.37" y="276.04"/>
+  <poi id="poi_shop_343" name="Ghee Roast Company" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2299.31" y="417.55"/>
+  <poi id="poi_shop_344" name="Kazan Japanese Ramen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2268.09" y="463.34"/>
+  <poi id="poi_shop_345" name="Botany Brew and Kitchen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1727.39" y="327.44"/>
+  <poi id="poi_shop_346" name="Bangalore Thindies" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1978.77" y="1147.63"/>
+  <poi id="poi_education_347" name="Government Institute of Printing Technology" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="442.51" y="797.32"/>
+  <poi id="poi_worship_348" name="Dargah Hazrath Syedanna Yaqeen Shah" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="704.30" y="1258.32"/>
+  <poi id="poi_bank_349" name="Axis Bank" type="bank" color="40,140,140,255" layer="5" width="14" height="14" x="1685.01" y="1300.77"/>
+  <poi id="poi_shop_350" name="Hotel &amp; Home Concepts" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1649.11" y="1480.09"/>
+  <poi id="poi_shop_351" name="Rolls on Wheels" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1640.04" y="1483.75"/>
+  <poi id="poi_shop_352" name="The Rustic Wall" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1649.99" y="1523.35"/>
+  <poi id="poi_shop_353" name="Olympus Xerox" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1582.12" y="1296.56"/>
+  <poi id="poi_shop_354" name="Pachu’s Rolls" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2679.64" y="339.48"/>
+  <poi id="poi_shop_355" name="GoPizza" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2609.49" y="443.82"/>
+  <poi id="poi_shop_356" name="The Antiquarian Bookworm" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2658.97" y="280.14"/>
+  <poi id="poi_shop_357" name="Glenand" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2368.23" y="412.98"/>
+  <poi id="poi_shop_358" name="The White Room Coffee &amp; Kitchen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2388.53" y="389.81"/>
+  <poi id="poi_shop_359" name="Tree Tops" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1994.12" y="335.31"/>
+  <poi id="poi_shop_360" name="Atty's Express Cafe" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2353.28" y="415.56"/>
+  <poi id="poi_shop_361" name="Biryani Blues" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2675.83" y="339.90"/>
+  <poi id="poi_hotel_362" name="Hotel AJ International" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2560.62" y="1098.64"/>
+  <poi id="poi_shop_363" name="Indira Canteen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2627.19" y="1408.25"/>
+  <poi id="poi_shop_364" name="Canteen" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="726.68" y="646.53"/>
+  <poi id="poi_tourism_365" name="Traffic Police Museum" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1700.61" y="1259.26"/>
+  <poi id="poi_worship_366" name="Sri Muneshwara Swamy Temple" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2171.83" y="1275.86"/>
+  <poi id="poi_tourism_367" name="Lion Statue 2 - Attara Kacheri Gate" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1331.86" y="604.88"/>
+  <poi id="poi_tourism_368" name="Lion Statue 1" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1325.41" y="598.85"/>
+  <poi id="poi_police_369" name="Cubbon Park Traffic Police Station" type="police" color="30,80,200,255" layer="8" width="18" height="18" x="1838.69" y="478.31"/>
+  <poi id="poi_shop_370" name="Aaha Thindi" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1715.31" y="1445.41"/>
+  <poi id="poi_hospital_371" name="Celera Diagnostics" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2260.10" y="1058.74"/>
+  <poi id="poi_shop_372" name="Hatti Kaapi" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2586.40" y="959.38"/>
+  <poi id="poi_shop_373" name="Kambali Bhavana" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1355.24" y="1294.16"/>
+  <poi id="poi_shop_374" name="Vodafone Idea" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2367.72" y="406.57"/>
+  <poi id="poi_shop_375" name="Sri Seshamahal Restaurant" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2292.90" y="453.37"/>
+  <poi id="poi_shop_376" name="Tasty Food" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2302.19" y="454.12"/>
+  <poi id="poi_shop_377" name="Santosh Chats" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2302.23" y="457.68"/>
+  <poi id="poi_shop_378" name="Dhanalakshmi Tiffin Room" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2292.18" y="482.50"/>
+  <poi id="poi_shop_379" name="Paragon Quick Bites" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2319.47" y="383.10"/>
+  <poi id="poi_shop_380" name="The Chatpata Affair" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2320.83" y="407.35"/>
+  <poi id="poi_shop_381" name="Appam &amp; Co. by Paragon" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2301.23" y="429.72"/>
+  <poi id="poi_shop_382" name="Easy Bites by Empire" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2344.56" y="414.99"/>
+  <poi id="poi_shop_383" name="The Green Door Coffee House" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1678.34" y="1261.37"/>
+  <poi id="poi_shop_384" name="Tribal Brew Coffee" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2683.30" y="339.08"/>
+  <poi id="poi_shop_385" name="Kokoro" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2261.35" y="425.25"/>
+  <poi id="poi_shop_386" name="Burger &amp; Strawberries" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2318.19" y="415.17"/>
+  <poi id="poi_shop_387" name="Maverick and Farmer Coffee" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2307.15" y="415.51"/>
+  <poi id="poi_shop_388" name="Designer" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2585.42" y="394.13"/>
+  <poi id="poi_shop_389" name="Loya" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="379.19" y="1460.48"/>
+  <poi id="poi_shop_390" name="Hey Habibi" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2642.71" y="473.32"/>
+  <poi id="poi_shop_391" name="Koriken" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2274.53" y="461.02"/>
+  <poi id="poi_shop_392" name="6KIOM" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1852.05" y="445.52"/>
+  <poi id="poi_shop_393" name="Cha Hong Kong Eating House" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2254.40" y="426.42"/>
+  <poi id="poi_hotel_394" name="Ivory Tower" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2591.59" y="412.27"/>
+  <poi id="poi_shop_395" name="Ishaara" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2258.93" y="401.01"/>
+  <poi id="poi_shop_396" name="Om Shri Poojyaya Travellers" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2651.92" y="341.27"/>
+  <poi id="poi_shop_397" name="The Filter Coffee" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2293.29" y="417.95"/>
+  <poi id="poi_chowk_398" name="Chandni Chowk Road" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="2420.67" y="1497.57"/>
+  <poi id="poi_chowk_399" name="Chandni Chowk Road" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="2629.54" y="1538.77"/>
+  <poi id="poi_shop_400" name="Russel Market" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2661.09" y="1497.05"/>
+  <poi id="poi_chowk_401" name="Cubbon Park Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="1060.10" y="421.92"/>
+  <poi id="poi_education_402" name="Sri Jayachamarajendra Government Polytechnic" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="548.68" y="696.79"/>
+  <poi id="poi_education_403" name="Nrupathunga University" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="429.65" y="201.59"/>
+  <poi id="poi_worship_404" name="Saint Mark's Cathedral" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2086.60" y="485.52"/>
+  <poi id="poi_tourism_405" name="Jawaharlal Nehru Planetarium" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="943.56" y="1416.56"/>
+  <poi id="poi_hotel_406" name="Taj West End" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="353.47" y="1540.30"/>
+  <poi id="poi_hospital_407" name="Bowring and Lady Curzon Hospitals" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2507.76" y="1254.03"/>
+  <poi id="poi_hotel_408" name="Hotel Paraag" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="1434.92" y="1193.03"/>
+  <poi id="poi_tourism_409" name="Karnataka Government Museum" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1587.74" y="355.53"/>
+  <poi id="poi_education_410" name="State Central Library" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="1024.06" y="289.03"/>
+  <poi id="poi_chowk_411" name="KR Circle Underpass" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="655.60" y="395.61"/>
+  <poi id="poi_chowk_412" name="KR Circle Underpass" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="732.16" y="473.24"/>
+  <poi id="poi_chowk_413" name="KR Circle Underpass" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="695.83" y="432.23"/>
+  <poi id="poi_govt_414" name="Old KGID Building" type="govt" color="120,30,30,255" layer="7" width="18" height="18" x="1472.10" y="891.67"/>
+  <poi id="poi_education_415" name="Indira Priyadarshini Children's Library" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="919.31" y="420.01"/>
+  <poi id="poi_shop_416" name="Sundaram Motors" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1635.57" y="215.79"/>
+  <poi id="poi_hospital_417" name="Sir Haji Ismail Gosha Sait Hospital" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="2024.99" y="1351.48"/>
+  <poi id="poi_education_418" name="University Visvesvaraya College of Engineering" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="534.46" y="316.77"/>
+  <poi id="poi_hospital_419" name="Sparsh Hospital For Advanced Surgeries, Bengaluru Urban" type="hospital" color="230,30,30,255" layer="9" width="22" height="22" x="1434.00" y="1293.36"/>
+  <poi id="poi_worship_420" name="Sultan Shah Masjid" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2255.42" y="1246.67"/>
+  <poi id="poi_shop_421" name="Shrungar Shopping Center" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2640.94" y="404.38"/>
+  <poi id="poi_govt_422" name="High Court of Karnataka" type="govt" color="120,30,30,255" layer="7" width="18" height="18" x="1204.19" y="692.62"/>
+  <poi id="poi_hotel_423" name="Radisson Blu Hotel, Atria" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="559.85" y="898.73"/>
+  <poi id="poi_station_424" name="Shivajinagar Bus Station" type="station" color="20,40,120,255" layer="9" width="22" height="22" x="2366.14" y="1295.20"/>
+  <poi id="poi_education_425" name="Govt R C College" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="663.01" y="1339.60"/>
+  <poi id="poi_police_426" name="CID Office" type="police" color="30,80,200,255" layer="8" width="18" height="18" x="456.61" y="1085.21"/>
+  <poi id="poi_tourism_427" name="Indira Gandhi Musical Fountain" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1155.38" y="1488.02"/>
+  <poi id="poi_tourism_428" name="National Military Memorial" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1018.06" y="1573.92"/>
+  <poi id="poi_hotel_429" name="Mastiff Hotel" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="1633.98" y="1228.84"/>
+  <poi id="poi_hotel_430" name="Ashraya International" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="1323.81" y="1327.52"/>
+  <poi id="poi_shop_431" name="Raymonds" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2669.53" y="417.85"/>
+  <poi id="poi_tourism_432" name="Visvesvaraya Industrial and Technology Museum" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1666.18" y="373.38"/>
+  <poi id="poi_hotel_433" name="High Gates" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2394.28" y="377.87"/>
+  <poi id="poi_police_434" name="Additional Director General of Police" type="police" color="30,80,200,255" layer="8" width="18" height="18" x="2162.53" y="644.48"/>
+  <poi id="poi_worship_435" name="Parsi Fire Temple" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="1751.63" y="1303.49"/>
+  <poi id="poi_hotel_436" name="Athaśrī Infantry" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="2454.35" y="887.88"/>
+  <poi id="poi_shop_437" name="Ocea Seafoods" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2674.53" y="1435.64"/>
+  <poi id="poi_worship_438" name="St. Andrews Church" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2496.04" y="857.89"/>
+  <poi id="poi_worship_439" name="St Mary's Basilica" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2492.20" y="1414.81"/>
+  <poi id="poi_education_440" name="Institute of Hotel Management" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="600.71" y="757.29"/>
+  <poi id="poi_police_441" name="Cyber Crime Police Station" type="police" color="30,80,200,255" layer="8" width="18" height="18" x="1461.38" y="1379.83"/>
+  <poi id="poi_police_442" name="Commisioner of Police" type="police" color="30,80,200,255" layer="8" width="18" height="18" x="1438.37" y="1424.17"/>
+  <poi id="poi_education_443" name="Stracey Memorial High School" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="2245.62" y="363.27"/>
+  <poi id="poi_shop_444" name="1 Sobha" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="2277.42" y="407.51"/>
+  <poi id="poi_education_445" name="BBMP PU College" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="2195.78" y="1332.80"/>
+  <poi id="poi_worship_446" name="Masjid-E-Ahle Hadees Choti Charminar" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2141.42" y="1296.65"/>
+  <poi id="poi_chowk_447" name="Balekundri Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="1738.99" y="1363.95"/>
+  <poi id="poi_hotel_448" name="The Chancery Hotel" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="1967.27" y="437.62"/>
+  <poi id="poi_chowk_449" name="KR Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="641.32" y="447.38"/>
+  <poi id="poi_tourism_450" name="Museum of Art and Photography" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1700.84" y="317.34"/>
+  <poi id="poi_tourism_451" name="Venkatappa Art Gallery" type="tourism" color="230,180,30,255" layer="6" width="16" height="16" x="1530.24" y="291.77"/>
+  <poi id="poi_worship_452" name="Abdul Gafoor Masjid" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="1876.82" y="1540.67"/>
+  <poi id="poi_education_453" name="Bowring and Lady Curzon Medical College" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="1908.58" y="1352.23"/>
+  <poi id="poi_shop_454" name="Curious" type="shop" color="140,90,40,255" layer="5" width="14" height="14" x="1026.03" y="1390.05"/>
+  <poi id="poi_chowk_455" name="Anil Kumble Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="2240.09" y="544.29"/>
+  <poi id="poi_chowk_456" name="Hotel Chalukya Junction" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="758.48" y="1410.67"/>
+  <poi id="poi_chowk_457" name="Police Thimmaya Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="1468.74" y="1121.40"/>
+  <poi id="poi_chowk_458" name="Mahatma Gandhi Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="1961.35" y="547.11"/>
+  <poi id="poi_chowk_459" name="BRV Junction" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="2305.60" y="846.42"/>
+  <poi id="poi_education_460" name="Government SKSJ Technology Institute" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="659.39" y="535.41"/>
+  <poi id="poi_worship_461" name="St. Paul's Church" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2603.49" y="1131.66"/>
+  <poi id="poi_chowk_462" name="Shanthaveri Gopalagowda Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="1040.82" y="664.30"/>
+  <poi id="poi_hotel_463" name="Southern Star Hotel" type="hotel" color="230,140,30,255" layer="6" width="16" height="16" x="1977.77" y="338.71"/>
+  <poi id="poi_chowk_464" name="Krishna Rajendra Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="642.78" y="475.74"/>
+  <poi id="poi_chowk_465" name="Ringwood Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="1054.52" y="407.16"/>
+  <poi id="poi_chowk_466" name="Balekundri Circle" type="chowk" color="255,200,0,255" layer="10" width="25" height="25" x="1729.31" y="1387.10"/>
+  <poi id="poi_worship_467" name="Jumma Masjid" type="worship" color="150,80,200,255" layer="8" width="18" height="18" x="2669.02" y="1219.83"/>
+  <poi id="poi_education_468" name="Maulana Azad Model School" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="2171.07" y="1258.11"/>
+  <poi id="poi_education_469" name="Neev" type="education" color="60,160,60,255" layer="8" width="20" height="20" x="1785.01" y="1463.00"/>
+</additional>
