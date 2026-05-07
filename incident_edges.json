@@ -1,0 +1,42 @@
+[
+  {
+    "id": "360861358#0",
+    "type": "highway.primary",
+    "lanes": 2,
+    "length": 128.55,
+    "center_x": 1654.16125,
+    "center_y": 1247.86
+  },
+  {
+    "id": "764500256#1",
+    "type": "highway.primary",
+    "lanes": 2,
+    "length": 204.31,
+    "center_x": 131.24333333333334,
+    "center_y": 811.0458333333332
+  },
+  {
+    "id": "435249314#0",
+    "type": "highway.secondary",
+    "lanes": 2,
+    "length": 340.53,
+    "center_x": 2669.366875,
+    "center_y": 443.34125
+  },
+  {
+    "id": "36913434#8",
+    "type": "highway.secondary",
+    "lanes": 2,
+    "length": 355.19,
+    "center_x": 1548.422,
+    "center_y": 210.286
+  },
+  {
+    "id": "161416660#3",
+    "type": "highway.primary",
+    "lanes": 5,
+    "length": 133.07,
+    "center_x": 794.182,
+    "center_y": 1552.837
+  }
+]

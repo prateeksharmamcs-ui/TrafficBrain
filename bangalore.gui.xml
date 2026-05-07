@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  GUI visualization settings for the Lucknow simulation.
+
+  The two important bits:
+    * poiName_show="1"   -> show the `name` attribute of every <poi>
+    * polyName_show="1"  -> show the `name` attribute of every <poly>
+                            (buildings get auto-named by polyconvert)
+
+  Loaded via the sumocfg <gui_only><gui-settings-file value="..."/></gui_only>
+  block, so sumo-gui starts with these settings already applied.
+-->
+<viewsettings>
+
+    <scheme name="lucknow"/>
+
+    <delay value="100"/>
+
+    <!-- Default zoom: roughly the whole network with some margin.
+         x,y are in network coordinates (UTM zone 44N, but offset to
+         (0,0) at the lower-left of the network bbox). -->
+    <viewport zoom="600" x="1474" y="921" angle="0"/>
+
+    <scheme name="real world">
+
+        <!-- Edges: keep the OSM color scheme -->
+        <edges laneEdgeMode="0"
+               scaleMode="0"
+               laneShowBorders="1"
+               showBikeMarkings="0"
+               showLinkDecals="1"
+               showLinkRules="1"
+               showRails="1"
+               hideConnectors="0"
+               widthExaggeration="1"
+               minSize="0.5"
+               showLaneDirection="0"
+               showSublanes="0"
+               spreadSuperposed="0"
+               edgeName_show="0"
+               edgeName_size="50"
+               edgeName_color="0.4,0.4,0.4,1"
+               internalEdgeName_show="0"
+               cwaEdgeName_show="0"
+               streetName_show="1"
+               streetName_size="35"
+               streetName_color="0,0,0,1"/>
+
+        <!-- Vehicles: color by type so the fleet is visually distinct -->
+        <vehicles vehicleMode="2"
+                  vehicleScaleMode="0"
+                  vehicleQuality="2"
+                  vehicle_minSize="2"
+                  vehicle_exaggeration="3"
+                  showBlinker="1"
+                  drawLaneChangePreference="0"
+                  drawMinGap="0"
+                  drawBrakeGap="0"
+                  showBTRange="0"
+                  showRouteIndex="0"
+                  scaleLength="1"
+                  showParkingInfo="0"
+                  vehicleName_show="0"
+                  vehicleName_size="40"
+                  vehicleName_color="0,0,0"/>
+
+        <!-- POIs: SHOW NAMES BY DEFAULT, that's the whole point. -->
+        <pois poiTextParam=""
+              poiName_show="1"
+              poiName_size="55"
+              poiName_color="0.05,0.05,0.05,1"
+              poiName_constantSize="1"
+              poiName_bgColor="1,1,1,0.7"
+              poiType_show="0"
+              poiType_size="40"
+              poiType_color="0.4,0.4,0.4,1"
+              poi_minSize="3"
+              poi_exaggeration="1.5"
+              poiDetail="16"/>
+
+        <!-- Polygons: show their names too if they have one -->
+        <polys polyName_show="1"
+               polyName_size="45"
+               polyName_color="0.1,0.1,0.1,1"
+               polyType_show="0"
+               poly_minSize="20"
+               poly_exaggeration="1"/>
+
+        <!-- Junctions -->
+        <junctions junctionMode="0"
+                   drawShape="1"
+                   drawCrossings="1"
+                   drawWalkingareas="0"
+                   junctionName_show="0"
+                   internalJunctionName_show="0"
+                   tlsPhaseIndex_show="0"
+                   junction_minSize="1"
+                   junction_exaggeration="1"/>
+
+    </scheme>
+
+    <!-- Polyfill: also start with the basic show-name flags applied to whatever
+         scheme the user switches to. -->
+    <breakpoints/>
+
+</viewsettings>
